@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Base -->
+  <CannedBase.label>recurso sin especificar</CannedBase.label>
+
+  <!-- Verduras enlatadas -->
+  <CannedVeggies.label>verduras enlatadas</CannedVeggies.label>
+  <CannedVeggies.description>Verduras enlatadas. Pueden comerse directamente (puaj) o usarse como ingrediente de cocina. No se estropean con el calor.</CannedVeggies.description>
+
+  <!-- Carne enlatada -->
+  <CannedMeat.label>carne enlatada</CannedMeat.label>
+  <CannedMeat.description>Carne enlatada. Puede comerse directamente (puaj) o usarse como ingrediente de cocina. No se estropea con el calor.</CannedMeat.description>
+
+  <!-- Fruta enlatada -->
+  <CannedFruit.label>fruta enlatada</CannedFruit.label>
+  <CannedFruit.description>Fruta enlatada. Puede comerse directamente o usarse como ingrediente de cocina. No se estropea con el calor.</CannedFruit.description>
+
+</LanguageData>

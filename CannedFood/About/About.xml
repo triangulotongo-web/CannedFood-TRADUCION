@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Canned Food (Continued)</name>
+  <packageId>Mlie.CannedFood</packageId>
+  <author>srauon (Updated to B18 by Xsile)</author>
+  <url>https://github.com/emipa606/CannedFood</url>
+  <supportedVersions>
+    <li>1.1</li>
+    <li>1.2</li>
+    <li>1.3</li>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description>[img]https://i.imgur.com/buuPQel.png[/img]
+Update of srauons mod
+https://steamcommunity.com/sharedfiles/filedetails/?id=735047411
+based on the update by Xsile
+https://steamcommunity.com/sharedfiles/filedetails/?id=1232455266
+
+- Added stackable graphic-type
+- Consumed cans and cans used in recipes will now spawn empty cans
+
+[img]https://i.imgur.com/pufA0kM.png[/img]
+
+[table]
+    [tr]
+        [td][url=https://dsc.gg/mlie][img]https://i.imgur.com/zdzzBrc.png[/img][/url][/td]
+        [td][url=https://github.com/emipa606/CannedFood][img]https://i.imgur.com/kTkpTOE.png[/img][/url][/td]
+    [/tr]
+    [tr]
+        [td][img]https://i.imgur.com/WjDSfUn.png[/img][/td]
+        [td][img]https://i.imgur.com/Be8E2qJ.png[/img][/td]
+    [/tr]
+[/table]
+	
+[img]https://i.imgur.com/Z4GOv8H.png[/img]
+Updated version of this mod by srauon https://steamcommunity.com/sharedfiles/filedetails/?id=735047411
+
+*I have taken the liberty of updating this mod without permission, at any point the original author request the removal of this mod it will be taken down immediately.*
+
+This simple mod gives you the opportunity to make canned food, which are great for both storaging and preserving food. To make canned food, you either need 5 meat or 5 vegetables and a can. You can easily make cans at the smithy for 1 steel, but you first need to research Smithing and Canning, before you are able to do all these things. Your colonists can directly eat the canned food or use these as a part of an ingredient.
+
+The canned food themselves won't spoil and it will take a really long time to deteriorate if they are outside.
+
+You can of course still play on your old save after downloading this mod.
+
+Changelog:
+
+B18 V1.0
+
+-Changed recipe for cans (1 steel makes 5 cans).
+-Added Canned fruit.
+-Canned Vegetables can no longer be made with berries and agave.
+-Canned Meat and Vegetables now give the ate raw food debuff if eaten.
+
+V1.1
+
+-Changed stack size of cans to 75.
+-Reduced work amount on canning.
+
+V1.2
+
+-Canned Meat and Vegetables now give the ate aweful meal debuff instead of raw food, as requested from feedback.
+-Canned goods can now be made in intervals of x10 at a 10% work decrease.
+
+
+Planned:
+
+-Make canned goods give empty cans back after used.
+
+
+Bugs/Compatiblity Issues:
+
+=None known currently.
+
+
+Credits:
+srauon for the previous mod.
+JuliaEllie for making the early version for this mod.
+Milon for maintaining and adding new features until A12d.
+
+[img]https://i.imgur.com/PwoNOj4.png[/img]
+[list]
+[*] See if the the error persists if you just have this mod and its requirements active.
+[*] If not, try adding your other mods until it happens again.
+[*] Post your error-log using [url=https://steamcommunity.com/workshop/filedetails/?id=818773962]HugsLib[/url] or the standalone [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Uploader[/url] and command Ctrl+F12
+[*] For best support, please use the Discord-channel for error-reporting.
+[*] Do not report errors by making a discussion-thread, I get no notification of that.
+[*] If you have the solution for a problem, please post it to the GitHub repository.
+[*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
+[/list] 
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2501661373][img]https://img.shields.io/github/v/release/emipa606/CannedFood?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  preservation</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+</ModMetaData>
